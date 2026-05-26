@@ -1,0 +1,28 @@
+<Window x:Class="ClipShot.Windows.HelpWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ClipShot Help"
+        Height="420"
+        Width="480"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+    <ScrollViewer Padding="20">
+        <StackPanel>
+            <TextBlock Text="ClipShot" FontSize="22" FontWeight="Bold" />
+            <TextBlock Text="Screenshots &amp; clipboard for Windows" Foreground="Gray" Margin="0,0,0,12" />
+            <TextBlock TextWrapping="Wrap" Margin="0,0,0,12"
+                       Text="ClipShot captures your screen or appends clipboard text to a notes log. Designed for Windows 10 and 11 by CodeBhai.com." />
+            <TextBlock Text="Toolbar" FontWeight="SemiBold" />
+            <TextBlock TextWrapping="Wrap" Margin="0,4,0,12"
+                       Text="Notes (first icon) — append clipboard text to your notes log; the toast has Open file (opens the log) and Open folder.&#x0a;Camera — capture using your Settings monitor mode.&#x0a;Chevron — region, combined monitors, or active window.&#x0a;Gear — screenshot folder, notes log path, format, hotkeys." />
+            <TextBlock Text="Default hotkeys" FontWeight="SemiBold" />
+            <TextBlock x:Name="HotkeyText" TextWrapping="Wrap" Margin="0,4,0,12" />
+            <TextBlock Text="Settings location" FontWeight="SemiBold" />
+            <TextBlock x:Name="SettingsPathText" TextWrapping="Wrap" Foreground="Gray" Margin="0,4,0,12" />
+            <TextBlock HorizontalAlignment="Center" Foreground="#FF2563EB">
+                <Hyperlink NavigateUri="https://codebhai.com" RequestNavigate="Hyperlink_RequestNavigate">codebhai.com</Hyperlink>
+            </TextBlock>
+            <Button Content="Close" Width="90" HorizontalAlignment="Right" Margin="0,16,0,0" IsDefault="True" Click="Close_Click" />
+        </StackPanel>
+    </ScrollViewer>
+</Window>

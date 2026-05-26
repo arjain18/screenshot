@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ClipShot.Core/ClipShot.Core.csproj" />
+    <Project Path="src/ClipShot/ClipShot.csproj" />
+  </Folder>
+</Solution>
